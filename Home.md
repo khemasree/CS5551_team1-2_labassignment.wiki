@@ -1,13 +1,18 @@
 2)Created a repository in GitHub web by name "CS5551_teamname_labassignments"
 -Added two folders Documentation and Source in windows explorer.
-
+![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/Documentation/Local.PNG)
+![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/Documentation/Desktop.PNG)
 -From github desktop,pushed those files and folders to the remote
-
+![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/Documentation/Github.PNG)
 
 3)Using Zenhub tool created 15 issues by assigning all the parameters like estimates, Label, Assigned to etc .
 Later 3 milestones naming Phase1,Phase2 and Phase3 are created and assigned all the respective issues to them, status of the issues are viewed in board dashboard
+![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/Documentation/Board.PNG)
 
 -Burndown chart are displayed as below for all the three milestones
+![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/Documentation/chart1.PNG)
+![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/Documentation/Phase%202.PNG)
+![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/Documentation/Phase3.PNG)
 
 4)ATM Class Diagram
 
@@ -21,6 +26,7 @@ Later 3 milestones naming Phase1,Phase2 and Phase3 are created and assigned all 
 -Without Account transactions are not possible-Composition
 -Transaction class can have sub classes withdrawal,Deposit, Mini Statement,Pin change. without them transaction can still exist-Aggregation
 
+![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/Documentation/ATM%20Class%20Diagram.jpg)
 
 
 
