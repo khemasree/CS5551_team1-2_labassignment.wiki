@@ -1,3 +1,10 @@
+Member1 Name:Hemasree Koganti
+Member1 ClassId:11
+Member2 Name:Sai priyanka Gurajada
+Member2 ClassId:8
+Member2 wiki link: https://github.com/spriyankag/CS5551_1-2_labassignments/wiki
+
+
 2)Created a repository in GitHub web by name "CS5551_teamname_labassignments"
 -Added two folders Documentation and Source in windows explorer.
 ![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/Documentation/Local.PNG)
