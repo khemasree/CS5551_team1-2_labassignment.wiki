@@ -1,8 +1,12 @@
 Member1 ID:11
+
 Member1 Name:Hemasree Koganti
+
 Member2 ID:8
+
 Member2 Name: Sai Priyanka Gurajada
-Member2 wiki link: 
+
+Member2 wiki link: https://github.com/spriyankag/CS5551_1-2_labassignments/wiki/ICP-3
 
 1)Created new application id,key  for Edmam nutrition search and IBM watson and added them in local application
 
