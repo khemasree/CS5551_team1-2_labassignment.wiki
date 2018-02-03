@@ -3,7 +3,7 @@
 ![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/ICP%203/Documentation/edmamsignin.PNG)
 ![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/ICP%203/Documentation/WatsonLogin.PNG)
 
-2)Using HTML and angular js framework created an application  with a textbox and button to take user inputs.
+2)Using HTML and angular js framework created an application  with a textbox and button to take user inputs.The user inputs are accessed using $Scope
 
 ![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/ICP%203/Documentation/HomePage.PNG)
 ![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/ICP%203/Documentation/HTML%20page.PNG)
