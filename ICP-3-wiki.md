@@ -1,3 +1,9 @@
+Member1 ID:11
+Member1 Name:Hemasree Koganti
+Member2 ID:8
+Member2 Name: Sai Priyanka Gurajada
+Member2 wiki link: 
+
 1)Created new application id,key  for Edmam nutrition search and IBM watson and added them in local application
 
 ![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/ICP%203/Documentation/edmamsignin.PNG)
