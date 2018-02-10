@@ -6,7 +6,7 @@ Member 2 Name: Sai Priyanka Gurajada
 
 Member 2 Id:8
 
-Member 2 Wiki link:
+Member 2 Wiki link:https://github.com/spriyankag/ICP4/wiki
 1) Changed the login username and password validation to my name and password
 
 ![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/ICP%204/Documentation/Login_Validation_code.PNG)
