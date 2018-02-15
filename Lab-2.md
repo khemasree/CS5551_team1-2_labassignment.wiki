@@ -10,6 +10,7 @@ Login through facebook using client-id created in developers.facebook.com
 
 Login through gmail using google api
 ![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/Lab%20Assignment%202/Documentation/Gmail_login_1.PNG)
+![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/Lab%20Assignment%202/Documentation/Google_code.PNG)
 
 Login code snippet:
 ![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/Lab%20Assignment%202/Documentation/Login_code.PNG)
@@ -34,3 +35,5 @@ About page is included to add the breif summary of project and contact page has 
 to display team members information in contact page a table is created.
 ![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/Lab%20Assignment%202/Documentation/Code_contact.PNG)
 ![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/Lab%20Assignment%202/Documentation/contact.PNG)
+
+References: Developers.google.com, facebook api, w3schools for CSS
