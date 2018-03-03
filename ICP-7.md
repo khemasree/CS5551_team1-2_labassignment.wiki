@@ -2,6 +2,7 @@ Name: Hemasree Koganti
 Class ID: 11
 Technical partner: Sai Priyanka Gurajjada
 ID: 8 
+wiki link: https://github.com/spriyankag/ICP7/wiki
 
 1.Create your own firebase account enable authentication using email and password 
 
