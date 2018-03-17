@@ -1,3 +1,5 @@
+ICP partners Link: https://github.com/spriyankag/icp9/wiki
+
 Created a new collection (database table) in Mlab account and added a user to it
 
 ![](https://github.com/khemasree/CS5551_team1-2_labassignment/blob/master/ICP%209/Documentation/mlab_db.PNG)
