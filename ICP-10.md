@@ -1,5 +1,5 @@
 
-partner's wiki link: 
+partner's wiki link: https://github.com/spriyankag/icp10/wiki
 
 - Create a heroku account on heroku.com
 
